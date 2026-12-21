@@ -1,0 +1,236 @@
+:root {
+  /* Exact Framer Design Tokens */
+  --token-white: #ffffff;
+  --token-white-48: rgba(255, 255, 255, 0.48);
+  --token-white-70: rgba(255, 255, 255, 0.7);
+  --token-white-24: rgba(255, 255, 255, 0.24);
+  --token-white-12: rgba(255, 255, 255, 0.12);
+  --token-white-08: rgba(255, 255, 255, 0.08);
+  --token-transparent: rgba(255, 255, 255, 0);
+
+  --token-black: #000000;
+  --token-black-56: rgba(0, 0, 0, 0.56);
+  --token-black-48: rgba(0, 0, 0, 0.48);
+  --token-black-24: rgba(0, 0, 0, 0.24);
+  --token-black-12: rgba(0, 0, 0, 0.12);
+  --token-black-08: rgba(0, 0, 0, 0.08);
+
+  --token-dark: #121212;
+  --token-surface-0: #fcfcfc;
+  --token-surface-1: #f9fafb;
+  --token-surface-2: #f2f4f7;
+  --token-border-1: #e4e7ec;
+  --token-border-2: #d0d5dd;
+  --token-muted-1: #98a2b3;
+  --token-muted-2: #667085;
+
+  --token-accent-blue: #4573ff;
+  --token-accent-orange: #ec5a29;
+
+  /* Blog Category Badge Colors */
+  --badge-gear: #601d39;
+  --badge-lighting: #3a4f30;
+  --badge-editing: #a83a17;
+  --badge-business: #162fb0;
+
+  /* Typography */
+  --font-sans: "Inter", "Inter Placeholder", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Layout */
+  --container-max: 1200px;
+  --section-px-desktop: 64px;
+  --section-px-tablet: 32px;
+  --section-px-mobile: 24px;
+  --section-py: 80px;
+
+  /* Radii */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-btn: 10px;
+  --radius-card: 16px;
+  --radius-bento: 20px;
+  --radius-lg: 32px;
+  --radius-pill: 100px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: var(--token-white);
+  color: var(--token-black);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+figure,
+ul,
+ol {
+  margin: 0;
+}
+
+ul,
+ol {
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: var(--font-sans);
+}
+
+img,
+video,
+svg {
+  display: block;
+}
+
+/* Framer-matched Typography Presets */
+.type-h1 {
+  font-size: 80px;
+  font-weight: 500;
+  line-height: 110%;
+  letter-spacing: -0.06em;
+  color: var(--token-black);
+}
+
+.type-h2 {
+  font-size: 55px;
+  font-weight: 500;
+  line-height: 120%;
+  letter-spacing: -0.06em;
+  color: var(--token-black);
+}
+
+.type-h2-sm {
+  font-size: 40px;
+  font-weight: 500;
+  line-height: 120%;
+  letter-spacing: -0.06em;
+  color: var(--token-black);
+}
+
+.type-h3 {
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 120%;
+  letter-spacing: -0.05em;
+  color: var(--token-black);
+}
+
+.type-quote {
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 120%;
+  letter-spacing: -0.05em;
+}
+
+.type-card-title {
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 110%;
+  letter-spacing: -0.06em;
+}
+
+.type-body-lg {
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 150%;
+  letter-spacing: -0.05em;
+}
+
+.type-body-md {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 150%;
+  letter-spacing: -0.05em;
+}
+
+.type-body {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 150%;
+  letter-spacing: -0.04em;
+}
+
+.type-body-sm {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 150%;
+  letter-spacing: -0.04em;
+}
+
+.type-label {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 140%;
+  letter-spacing: -0.03em;
+  color: var(--token-black-48);
+}
+
+.type-badge {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 150%;
+  letter-spacing: -0.04em;
+}
+
+/* Breakpoints matching Framer exactly */
+@media (max-width: 1199.98px) and (min-width: 810px) {
+  .type-h1 {
+    font-size: 64px;
+  }
+  .type-h2-sm {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 809.98px) {
+  .type-h1 {
+    font-size: 40px;
+  }
+  .type-h2 {
+    font-size: 40px;
+  }
+  .type-h2-sm {
+    font-size: 32px;
+  }
+  .type-card-title {
+    font-size: 28px;
+  }
+  .type-body-lg {
+    font-size: 20px;
+  }
+  .type-quote {
+    font-size: 26px;
+  }
+}
